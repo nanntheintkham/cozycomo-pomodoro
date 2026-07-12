@@ -1,5 +1,7 @@
 # Cozycomo 🌸 — a cute Pomodoro companion
 
+**🌐 Live app: [cozycomopomodoro.netlify.app](https://cozycomopomodoro.netlify.app)**
+
 A cozy, pastel Pomodoro timer with a mascot cat, four ambient themes, task tracking, stats, streaks and achievement badges.
 
 ## Getting started
